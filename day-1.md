@@ -1,6 +1,8 @@
 # Daily Learning
 ## Morning Planning
 
+<img alt="Cloudy morning" src="https://octodex.github.com/images/cloud.jpg" width="100" align="right">
+
 ## Review
 
 - [ ] Check out the [github blog](https://github.blog/) for topic ideas.
@@ -14,3 +16,6 @@ ffmpeg -i input.mp4 -vf "negate,hue=h=180,eq=contrast=1.2:saturation=1.1" output
 ```
 
 Use `git status` to list all new or modified files that haven't yet been committed.
+
+<img alt="Mona the Octocat" src="https://octodex.github.com/images/original.png"
+width="200" align="right">
